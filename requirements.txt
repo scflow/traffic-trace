@@ -1,0 +1,12 @@
+numpy
+opencv-python
+ultralytics
+tqdm
+PyYAML
+rdp
+gunicorn
+fastdtw
+scipy
+scikit-learn
+fastdtw
+tslearn

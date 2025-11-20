@@ -1,0 +1,13 @@
+# class_mapping.yaml
+# This file maps the class IDs from the trajectory data to both the
+# Chinese names used in the final CSV report and the original YOLO model class names.
+
+class_map:
+  0: { 'yolo_name': 'truck', 'chinese_name': '货车' }
+  1: { 'yolo_name': 'bus', 'chinese_name': '大巴车' }
+  2: { 'yolo_name': 'engineering_vehicle', 'chinese_name': '工程用车' }
+  3: { 'yolo_name': 'car', 'chinese_name': '轿车' }
+  4: { 'yolo_name': 'tricycle', 'chinese_name': '三轮车' }
+  5: { 'yolo_name': 'motorcycle', 'chinese_name': '两轮摩托车' }
+  6: { 'yolo_name': 'bicycle', 'chinese_name': '自行车' }
+  7: { 'yolo_name': 'person', 'chinese_name': '行人' }
